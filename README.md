@@ -5,8 +5,8 @@
 
 ## Hoofdissues
 - [D) Klantvraag en ontwerp](https://github.com/Tibor146/Tivoli-Games/issues/2)
-- [E) Bouw en eerste tests](https://github.com/TEAM/REPO/issues/NUMMER-E)
-- [I) Verbetering en hertests](https://github.com/TEAM/REPO/issues/NUMMER-I)
+- [E) Bouw en eerste tests](https://github.com/Tibor146/Tivoli-Games/issues/3)
+- [I) Verbetering en hertests](https://github.com/Tibor146/Tivoli-Games/issues/4)
 - [M) Uitleg en samenwerking](https://github.com/TEAM/REPO/issues/NUMMER-M)
 
 ## Zo gebruik je het
