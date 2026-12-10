@@ -7,7 +7,7 @@
 - [D) Klantvraag en ontwerp](https://github.com/Tibor146/Tivoli-Games/issues/2)
 - [E) Bouw en eerste tests](https://github.com/Tibor146/Tivoli-Games/issues/3)
 - [I) Verbetering en hertests](https://github.com/Tibor146/Tivoli-Games/issues/4)
-- [M) Uitleg en samenwerking](https://github.com/TEAM/REPO/issues/NUMMER-M)
+- [M) Uitleg en samenwerking](https://github.com/Tibor146/Tivoli-Games/issues/5)
 
 ## Zo gebruik je het
 1. [Waar begin je?]
