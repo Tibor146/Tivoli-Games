@@ -15,4 +15,4 @@
 
 ## Code en demo
 - [Broncode](https://github.com/TEAM/REPO)
-- [Open de demo](https://JULLIE-DEMO)
+- [Open de demo](https://tibor146.github.io/Tivoli-Games/)
