@@ -14,5 +14,5 @@
 2. [Wat doe je en wat zie je daarna?]
 
 ## Code en demo
-- [Broncode](https://github.com/TEAM/REPO)
+- [Broncode](https://github.com/Tibor146/Tivoli-Games)
 - [Open de demo](https://tibor146.github.io/Tivoli-Games/)
